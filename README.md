@@ -30,6 +30,7 @@ El archivo [`macchiato.json`](macchiato.json) se mantiene para versiones anterio
 ## Notas del tema
 - `Gradient: false` desactiva los degradados de la interfaz, para que los botones queden planos y uniformes.
 - `Deactivated Overlay` usa el color Crust de Macchiato, así los dispositivos y pistas desactivados mantienen el tono del tema.
+- Las pistas dentro de un grupo se ven con un fondo un poco distinto: Bitwig mezcla alrededor de un 10 % del color del grupo sobre `Dark Timeline Background`. No existe ninguna clave del tema para controlarlo. Para que el fondo siga en el tono de Macchiato, usa colores fríos de la paleta en los grupos (Lavender `#b7bdf8`, Blue `#8aadf4`, Sapphire `#7dc4e4`, Mauve `#c6a0f6`); los colores cálidos (amarillo, naranja, rojo) producen un gris marrón.
 
 ## Capturas
 Configuración de las capturas en Bitwig:
